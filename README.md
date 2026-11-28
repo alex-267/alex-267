@@ -67,8 +67,10 @@ Currently in my final year of a Network & Security Engineering degree, I enjoy b
       <li>you're a relative of JYP and can give me free tickets to concerts</li>
       <li>you're literally a member of Twice</li>
     </ul>
-    but I guess it's also fine if you don't meet these conditions...
+    <br><br>
     <img src="./assets/nayeonnerd.jpg" alt="veryfunnypic" width="350" />
+    <br>
+    but I guess it's also fine if you don't meet these conditions...
   </details>
 </div>
 
