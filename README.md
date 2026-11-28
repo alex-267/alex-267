@@ -1,16 +1,17 @@
-## Hi there 👋
+# Salut 👋
 
-<!--
-**alex-267/alex-267** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bienvenue sur mon profil GitHub ! Je partage ici mes projets, mes expérimentations et ce que j’apprends au fil du temps.
 
-Here are some ideas to get you started:
+## À propos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 J’apprends actuellement : **[technologie ou sujet]**
+- 🛠️ J’utilise : **[langages et outils]**
+- 🎯 Je m’intéresse à : **[vos centres d’intérêt]**
+
+## Projets à découvrir
+
+- **[Nom du projet]** — [courte description](lien-vers-le-projet)
+
+## Me contacter
+
+- **[Votre moyen de contact préféré]** : [lien]
